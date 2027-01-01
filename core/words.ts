@@ -1,5 +1,12 @@
 export const ANSWERS = [
-    "PURRS", "TREAT", "CLAWS", "MEOWS",
-    "KITTY", "MOUSE", "FLUFF", "TAILS",
-    "TABBY", "FURRY", "HISSY",
+  "PURRS", "TREAT", "CLAWS", "MEOWS",
+  "KITTY", "MOUSE", "FLUFF", "TAILS",
+  "TABBY", "FURRY", "HISSY", "CATTY",
+  "YARNS", "FISHY", "MILKY", "SNEAK",
+  "CHASE", "PERCH", "LEAPS", "SLEEP",
+  "COMFY", "FERAL", "STRAY", "BEANS",
+  "LICKS", "CURLS", "BIRDS", "SUNNY",
+  "PLUSH", "WHISK", "CHIRP", "KNEAD",
+  "GROOM", "PRANK", "LOAFS", "BLEPS",
+  "SILLY",
 ];

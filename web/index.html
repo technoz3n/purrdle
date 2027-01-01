@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>purrdle :3</title>
+    <style>
+        :root {
+            --bg: #170f24;
+            --panel: #2a1d40;
+            --purple: #b266ff;
+            --hit: #8b3dff;
+            --near: #d9669f;
+            --miss: #3a3344;
+            --text: #f3eaff;
+            --tile: clamp(28px, 5.2dvh, 52px);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+        }
+
+        body {
+            min-height: 100dvh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 12px;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+        }
+
+        h1 {
+            font-size: 2rem;
+            color: var(--purple);
+            letter-spacing: .04em;
+        }
+
+        #cat {
+            position: relative;
+            margin-top: 12px;
+            padding: 6px 22px;
+            background: var(--panel);
+            border-radius: 20px;
+            font-size: 1.2rem;
+        }
+
+        #cat::before,
+        #cat::after {
+            content: "";
+            position: absolute;
+            bottom: calc(100% - 4px);
+            border: 11px solid transparent;
+            border-bottom: 18px solid var(--panel);
+            border-top: 0;
+        }
+
+        #cat::before {
+            left: 12px;
+        }
+
+        #cat::after {
+            right: 12px;
+        }
+
+        #lives {
+            color: var(--purple);
+            letter-spacing: 3px;
+        }
+
+        #board {
+            display: grid;
+            grid-template-columns: repeat(5, var(--tile));
+            gap: 5px;
+        }
+
+        .tile {
+            height: var(--tile);
+            display: grid;
+            place-items: center;
+            border: 2px solid var(--panel);
+            border-radius: 10px;
+            font-size: calc(var(--tile) * .55);
+            font-weight: 600;
+        }
+
+        .hit {
+            background: var(--hit) !important;
+            border-color: var(--hit) !important;
+        }
+
+        .near {
+            background: var(--near) !important;
+            border-color: var(--near) !important;
+        }
+
+        .miss {
+            background: var(--miss) !important;
+            border-color: var(--miss) !important;
+        }
+
+        #keys {
+            width: min(100%, 480px);
+            display: grid;
+            gap: 6px;
+        }
+
+        .row {
+            display: flex;
+            gap: 4px;
+            justify-content: center;
+        }
+
+        button {
+            font: 600 1rem -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+            color: var(--text);
+            background: var(--panel);
+            border: 0;
+            border-radius: 8px;
+            min-height: 42px;
+            flex: 1;
+            max-width: 70px;
+            cursor: pointer;
+        }
+
+        button:focus-visible {
+            outline: 2px solid var(--text);
+        }
+
+        #again {
+            max-width: none;
+            flex: none;
+            padding: 0 20px;
+            background: var(--hit);
+        }
+
+        #again[hidden] {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>purrdle :3</h1>
+    <div id="cat" aria-live="polite"></div>
+    <div id="lives"></div>
+    <div id="board"></div>
+    <p id="note" aria-live="polite"></p>
+    <button id="again" hidden>play again</button>
+    <div id="keys"></div>
+    <h5>made with 💜 by technoz3n</h5>
+    <script type="module" src="./app.ts"></script>
+</body>
+
+</html>
