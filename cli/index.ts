@@ -27,10 +27,10 @@ function draw() {
   console.log(paint("\n  ╭─────────────────╮", PURPLE));
   console.log(paint("  │     purrdle     │", PURPLE));
   console.log(paint("  ╰─────────────────╯", PURPLE));
-  console.log(`     ${paint(mood, PURPLE)}`);
-  console.log(`  ${paint("♥ ".repeat(lives), PURPLE)}${paint("♡ ".repeat(LIVES - lives), DIM)}\n`);
+  console.log(`       ${paint(mood, PURPLE)}`);
+  console.log(`   ${paint("♥ ".repeat(lives), PURPLE)}${paint("♡ ".repeat(LIVES - lives), DIM)}\n`);
 
-  for (const row of rows) console.log(`    ${row}`);
+  for (const row of rows) console.log(`  ${row}`);
   console.log();
 
   ["QWERTYUIOP", "ASDFGHJKL", "ZXCVBNM"].forEach((line, i) => {
