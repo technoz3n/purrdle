@@ -1,0 +1,16 @@
+{
+  "name": "purrdle",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "cli": "bun cli/index.ts",
+    "dev": "bun web/index.html",
+    "test": "bun test",
+    "build:web": "bun build ./web/index.html --outdir=dist/web",
+    "build:cli": "bun build --compile cli/index.ts --outfile dist/purrdle"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
